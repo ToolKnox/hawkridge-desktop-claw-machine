@@ -1,0 +1,40 @@
+{
+ "started": "2026-12-25 22:20:36",
+ "mutation": "hole",
+ "parts": {
+  "instances": 409,
+  "printed": 43,
+  "printed_files": 20,
+  "fasteners": 291,
+  "screws": 161
+ },
+ "interference_default": {
+  "undeclared": [
+   [
+    "screw_49",
+    "x_clamp",
+    1.06
+   ]
+  ],
+  "declared_pairs": 188
+ },
+ "screws": {
+  "screws": 161,
+  "hole_checks": 220,
+  "worst_axis_mm": 0.3,
+  "bad": [
+   [
+    "x_clamp M3x10 (-8.0,-5.0)",
+    "x_clamp",
+    3.4,
+    0.3
+   ]
+  ]
+ },
+ "fail": [
+  "interference default: ['screw_49', 'x_clamp', 1.06]",
+  "screw: ['x_clamp M3x10 (-8.0,-5.0)', 'x_clamp', 3.4, 0.3]"
+ ],
+ "result": "FAIL",
+ "seconds": 29
+}

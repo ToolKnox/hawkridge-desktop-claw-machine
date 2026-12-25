@@ -1,0 +1,759 @@
+{
+  "version": 1,
+  "author": "Hawkridge",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-a4988",
+      "id": "drvX",
+      "top": -260,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "mX",
+      "top": -420,
+      "left": 20,
+      "attrs": {
+        "size": "17",
+        "display": "steps",
+        "arrow": "orange"
+      }
+    },
+    {
+      "type": "wokwi-a4988",
+      "id": "drvYL",
+      "top": -260,
+      "left": 190,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "mYL",
+      "top": -420,
+      "left": 170,
+      "attrs": {
+        "size": "17",
+        "display": "steps",
+        "arrow": "orange"
+      }
+    },
+    {
+      "type": "wokwi-a4988",
+      "id": "drvYR",
+      "top": -260,
+      "left": 340,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "mYR",
+      "top": -420,
+      "left": 320,
+      "attrs": {
+        "size": "17",
+        "display": "steps",
+        "arrow": "orange"
+      }
+    },
+    {
+      "type": "wokwi-a4988",
+      "id": "drvW",
+      "top": -260,
+      "left": 490,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "mW",
+      "top": -420,
+      "left": 470,
+      "attrs": {
+        "size": "17",
+        "display": "steps",
+        "arrow": "orange"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo",
+      "top": 260,
+      "left": 420,
+      "attrs": {
+        "horn": "double"
+      }
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled",
+      "top": 260,
+      "left": 200,
+      "attrs": {
+        "i2cAddress": "0x3c"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r330",
+      "top": 140,
+      "left": 560,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led-strip",
+      "id": "stripFront",
+      "top": 120,
+      "left": 620,
+      "attrs": {
+        "pixels": "13"
+      }
+    },
+    {
+      "type": "wokwi-led-strip",
+      "id": "stripBack",
+      "top": 180,
+      "left": 620,
+      "attrs": {
+        "pixels": "13"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer",
+      "top": 260,
+      "left": 40,
+      "attrs": {
+        "volume": "0.2"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnUp",
+      "top": 380,
+      "left": 40,
+      "attrs": {
+        "color": "black",
+        "key": "ArrowUp",
+        "label": "joy up",
+        "bounce": "1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnDown",
+      "top": 380,
+      "left": 150,
+      "attrs": {
+        "color": "black",
+        "key": "ArrowDown",
+        "label": "joy down",
+        "bounce": "1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnLeft",
+      "top": 380,
+      "left": 260,
+      "attrs": {
+        "color": "black",
+        "key": "ArrowLeft",
+        "label": "joy left",
+        "bounce": "1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnRight",
+      "top": 380,
+      "left": 370,
+      "attrs": {
+        "color": "black",
+        "key": "ArrowRight",
+        "label": "joy right",
+        "bounce": "1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnDrop",
+      "top": 380,
+      "left": 480,
+      "attrs": {
+        "color": "red",
+        "key": " ",
+        "label": "drop (space)",
+        "bounce": "1"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "swX",
+      "top": 480,
+      "left": 40,
+      "attrs": {
+        "value": "",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "swY",
+      "top": 480,
+      "left": 150,
+      "attrs": {
+        "value": "",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "swZ",
+      "top": 480,
+      "left": 260,
+      "attrs": {
+        "value": "",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "beam",
+      "top": 480,
+      "left": 370,
+      "attrs": {
+        "value": "",
+        "bounce": "0"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "drvX:STEP",
+      "mega:A0",
+      "green",
+      []
+    ],
+    [
+      "drvX:DIR",
+      "mega:A1",
+      "blue",
+      []
+    ],
+    [
+      "drvX:ENABLE",
+      "mega:38",
+      "orange",
+      []
+    ],
+    [
+      "drvX:SLEEP",
+      "drvX:RESET",
+      "gray",
+      []
+    ],
+    [
+      "drvX:MS1",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvX:MS2",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvX:MS3",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvX:VDD",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvX:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "drvX:1B",
+      "mX:B-",
+      "black",
+      []
+    ],
+    [
+      "drvX:1A",
+      "mX:B+",
+      "black",
+      []
+    ],
+    [
+      "drvX:2A",
+      "mX:A+",
+      "black",
+      []
+    ],
+    [
+      "drvX:2B",
+      "mX:A-",
+      "black",
+      []
+    ],
+    [
+      "drvYL:STEP",
+      "mega:A6",
+      "green",
+      []
+    ],
+    [
+      "drvYL:DIR",
+      "mega:A7",
+      "blue",
+      []
+    ],
+    [
+      "drvYL:ENABLE",
+      "mega:A2",
+      "orange",
+      []
+    ],
+    [
+      "drvYL:SLEEP",
+      "drvYL:RESET",
+      "gray",
+      []
+    ],
+    [
+      "drvYL:MS1",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvYL:MS2",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvYL:MS3",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvYL:VDD",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvYL:GND",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "drvYL:1B",
+      "mYL:B-",
+      "black",
+      []
+    ],
+    [
+      "drvYL:1A",
+      "mYL:B+",
+      "black",
+      []
+    ],
+    [
+      "drvYL:2A",
+      "mYL:A+",
+      "black",
+      []
+    ],
+    [
+      "drvYL:2B",
+      "mYL:A-",
+      "black",
+      []
+    ],
+    [
+      "drvYR:STEP",
+      "mega:46",
+      "green",
+      []
+    ],
+    [
+      "drvYR:DIR",
+      "mega:48",
+      "blue",
+      []
+    ],
+    [
+      "drvYR:ENABLE",
+      "mega:A8",
+      "orange",
+      []
+    ],
+    [
+      "drvYR:SLEEP",
+      "drvYR:RESET",
+      "gray",
+      []
+    ],
+    [
+      "drvYR:MS1",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvYR:MS2",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvYR:MS3",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvYR:VDD",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvYR:GND",
+      "mega:GND.4",
+      "black",
+      []
+    ],
+    [
+      "drvYR:1B",
+      "mYR:B-",
+      "black",
+      []
+    ],
+    [
+      "drvYR:1A",
+      "mYR:B+",
+      "black",
+      []
+    ],
+    [
+      "drvYR:2A",
+      "mYR:A+",
+      "black",
+      []
+    ],
+    [
+      "drvYR:2B",
+      "mYR:A-",
+      "black",
+      []
+    ],
+    [
+      "drvW:STEP",
+      "mega:26",
+      "green",
+      []
+    ],
+    [
+      "drvW:DIR",
+      "mega:28",
+      "blue",
+      []
+    ],
+    [
+      "drvW:ENABLE",
+      "mega:24",
+      "orange",
+      []
+    ],
+    [
+      "drvW:SLEEP",
+      "drvW:RESET",
+      "gray",
+      []
+    ],
+    [
+      "drvW:MS1",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvW:MS2",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvW:MS3",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvW:VDD",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drvW:GND",
+      "mega:GND.5",
+      "black",
+      []
+    ],
+    [
+      "drvW:1B",
+      "mW:B-",
+      "black",
+      []
+    ],
+    [
+      "drvW:1A",
+      "mW:B+",
+      "black",
+      []
+    ],
+    [
+      "drvW:2A",
+      "mW:A+",
+      "black",
+      []
+    ],
+    [
+      "drvW:2B",
+      "mW:A-",
+      "black",
+      []
+    ],
+    [
+      "servo:PWM",
+      "mega:11",
+      "orange",
+      []
+    ],
+    [
+      "servo:V+",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "servo:GND",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "oled:SDA",
+      "mega:20",
+      "blue",
+      []
+    ],
+    [
+      "oled:SCL",
+      "mega:21",
+      "purple",
+      []
+    ],
+    [
+      "oled:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "oled:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "r330:1",
+      "mega:44",
+      "green",
+      []
+    ],
+    [
+      "r330:2",
+      "stripFront:DIN",
+      "green",
+      []
+    ],
+    [
+      "stripFront:DOUT",
+      "stripBack:DIN",
+      "green",
+      []
+    ],
+    [
+      "stripFront:VDD",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "stripFront:VSS",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "stripBack:VDD",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "stripBack:VSS",
+      "mega:GND.4",
+      "black",
+      []
+    ],
+    [
+      "buzzer:2",
+      "mega:6",
+      "green",
+      []
+    ],
+    [
+      "buzzer:1",
+      "mega:GND.5",
+      "black",
+      []
+    ],
+    [
+      "btnUp:1.l",
+      "mega:23",
+      "green",
+      []
+    ],
+    [
+      "btnUp:2.l",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btnDown:1.l",
+      "mega:25",
+      "green",
+      []
+    ],
+    [
+      "btnDown:2.l",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "btnLeft:1.l",
+      "mega:27",
+      "green",
+      []
+    ],
+    [
+      "btnLeft:2.l",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "btnRight:1.l",
+      "mega:29",
+      "green",
+      []
+    ],
+    [
+      "btnRight:2.l",
+      "mega:GND.4",
+      "black",
+      []
+    ],
+    [
+      "btnDrop:1.l",
+      "mega:31",
+      "green",
+      []
+    ],
+    [
+      "btnDrop:2.l",
+      "mega:GND.5",
+      "black",
+      []
+    ],
+    [
+      "swX:2",
+      "mega:3",
+      "green",
+      []
+    ],
+    [
+      "swX:1",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "swY:2",
+      "mega:14",
+      "green",
+      []
+    ],
+    [
+      "swY:1",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "swZ:2",
+      "mega:18",
+      "green",
+      []
+    ],
+    [
+      "swZ:1",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "beam:2",
+      "mega:19",
+      "green",
+      []
+    ],
+    [
+      "beam:1",
+      "mega:GND.4",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

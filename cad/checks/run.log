@@ -1,0 +1,31 @@
+FAIL 32 failures
+  stl prize-chute: manifold=False bbox_diff=0.0000 bed=True valid=True
+  stl console-shell: manifold=False bbox_diff=0.0000 bed=True valid=True
+  finger to body clearance 0.300
+  moving clearance (0.0, ['lmY_L0', 'rod_Y-1', {'xc': -90.3, 'yc': -89.3, 'zhat': 256.5, 'alpha': 0.0}])
+  travel collision [{'xc': -90.3, 'yc': -89.3, 'zhat': 256.5, 'alpha': 0.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': -90.3, 'yc': -89.3, 'zhat': 256.5, 'alpha': 45.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': -90.3, 'yc': -89.3, 'zhat': 216.0, 'alpha': 0.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': -90.3, 'yc': -89.3, 'zhat': 216.0, 'alpha': 45.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': -90.3, 'yc': -89.3, 'zhat': 216.0, 'alpha': 0.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': -90.3, 'yc': -89.3, 'zhat': 216.0, 'alpha': 45.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': 98.0, 'yc': -89.3, 'zhat': 256.5, 'alpha': 0.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': 98.0, 'yc': -89.3, 'zhat': 256.5, 'alpha': 45.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': 98.0, 'yc': -89.3, 'zhat': 256.5, 'alpha': 45.0}, 'finger_B', 'acrylic_R', 229.018]
+  travel collision [{'xc': 98.0, 'yc': -89.3, 'zhat': 156.5, 'alpha': 0.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': 98.0, 'yc': -89.3, 'zhat': 156.5, 'alpha': 45.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': 98.0, 'yc': -89.3, 'zhat': 156.5, 'alpha': 45.0}, 'finger_B', 'skirt_RF', 229.018]
+  travel collision [{'xc': 98.0, 'yc': -89.3, 'zhat': 127.0, 'alpha': 0.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': 98.0, 'yc': -89.3, 'zhat': 127.0, 'alpha': 45.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': 98.0, 'yc': -89.3, 'zhat': 127.0, 'alpha': 45.0}, 'finger_B', 'skirt_RF', 229.018]
+  travel collision [{'xc': 98.0, 'yc': 88.0, 'zhat': 256.5, 'alpha': 45.0}, 'finger_B', 'acrylic_R', 229.018]
+  travel collision [{'xc': 98.0, 'yc': 88.0, 'zhat': 156.5, 'alpha': 45.0}, 'finger_B', 'skirt_RB', 229.018]
+  travel collision [{'xc': 98.0, 'yc': 88.0, 'zhat': 127.0, 'alpha': 45.0}, 'finger_B', 'skirt_RB', 229.018]
+  travel collision [{'xc': 98.0, 'yc': 0.0, 'zhat': 256.5, 'alpha': 45.0}, 'finger_B', 'acrylic_R', 229.018]
+  travel collision [{'xc': 98.0, 'yc': 0.0, 'zhat': 156.5, 'alpha': 45.0}, 'finger_B', 'skirt_RB', 229.018]
+  travel collision [{'xc': 98.0, 'yc': 0.0, 'zhat': 127.0, 'alpha': 45.0}, 'finger_B', 'skirt_RB', 229.018]
+  travel collision [{'xc': 0.0, 'yc': -89.3, 'zhat': 256.5, 'alpha': 0.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': 0.0, 'yc': -89.3, 'zhat': 256.5, 'alpha': 45.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': 0.0, 'yc': -89.3, 'zhat': 156.5, 'alpha': 0.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': 0.0, 'yc': -89.3, 'zhat': 156.5, 'alpha': 45.0}, 'yclamp_L', 'yidler_FL', 1.85]
+  travel collision [{'xc': 0.0, 'yc': -89.3, 'zhat': 127.0, 'alpha': 0.0}, 'yclamp_L', 'yidler_FL', 1.85]

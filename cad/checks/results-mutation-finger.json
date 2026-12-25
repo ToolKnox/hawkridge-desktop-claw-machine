@@ -1,0 +1,100 @@
+{
+ "started": "2026-12-25 22:21:40",
+ "mutation": "finger",
+ "parts": {
+  "instances": 409,
+  "printed": 43,
+  "printed_files": 20,
+  "fasteners": 291,
+  "screws": 161
+ },
+ "interference_default": {
+  "undeclared": [
+   [
+    "finger_A",
+    "finger_B",
+    12.051
+   ]
+  ],
+  "declared_pairs": 188
+ },
+ "screws": {
+  "screws": 161,
+  "hole_checks": 220,
+  "worst_axis_mm": 0.0,
+  "bad": []
+ },
+ "gears": {
+  "samples": [
+   [
+    0.0,
+    12.0515,
+    8.077,
+    1.0
+   ],
+   [
+    5.62,
+    11.4693,
+    8.109,
+    1.0
+   ],
+   [
+    11.25,
+    12.0069,
+    8.254,
+    1.0
+   ],
+   [
+    16.88,
+    11.7367,
+    8.064,
+    1.0
+   ],
+   [
+    22.5,
+    11.8545,
+    8.062,
+    1.0
+   ],
+   [
+    28.12,
+    11.9469,
+    8.217,
+    1.0
+   ],
+   [
+    33.75,
+    11.6036,
+    8.13,
+    1.0
+   ],
+   [
+    39.38,
+    12.0392,
+    8.076,
+    1.0
+   ],
+   [
+    45.0,
+    11.4127,
+    8.092,
+    1.0
+   ]
+  ],
+  "min_finger_body_mm": 1.0
+ },
+ "fail": [
+  "interference default: ['finger_A', 'finger_B', 12.051]",
+  "gears intersect at 0.0 deg: 12.051 mm3",
+  "gears intersect at 5.6 deg: 11.469 mm3",
+  "gears intersect at 11.2 deg: 12.007 mm3",
+  "gears intersect at 16.9 deg: 11.737 mm3",
+  "gears intersect at 22.5 deg: 11.855 mm3",
+  "gears intersect at 28.1 deg: 11.947 mm3",
+  "gears intersect at 33.8 deg: 11.604 mm3",
+  "gears intersect at 39.4 deg: 12.039 mm3",
+  "gears intersect at 45.0 deg: 11.413 mm3"
+ ],
+ "result": "FAIL",
+ "seconds": 54
+}

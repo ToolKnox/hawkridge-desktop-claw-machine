@@ -1,0 +1,4 @@
+build/
+host-tests/build/
+host-tests/build-san/
+claw_machine/build/

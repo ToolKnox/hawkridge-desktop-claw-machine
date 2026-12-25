@@ -1,0 +1,865 @@
+{
+ "started": "2026-12-25 22:22:42",
+ "mutation": "zswitch_old",
+ "parts": {
+  "instances": 409,
+  "printed": 43,
+  "printed_files": 20,
+  "fasteners": 291,
+  "screws": 161
+ },
+ "interference_default": {
+  "undeclared": [],
+  "declared_pairs": 188
+ },
+ "screws": {
+  "screws": 161,
+  "hole_checks": 220,
+  "worst_axis_mm": 0.0,
+  "bad": []
+ },
+ "tool_access": {
+  "screws": 161,
+  "tool_free_mm": 40.0,
+  "tool_radius": {
+   "M5": 2.3094010767585034,
+   "M5B": 1.7320508075688774,
+   "M3": 1.4433756729740645,
+   "M2": 1.5
+  },
+  "blocked": [
+   [
+    "zarm Z-switch M2x10 u5.1",
+    4.2,
+    1.5,
+    1.21,
+    [
+     "zarm"
+    ]
+   ],
+   [
+    "zarm Z-switch M2x10 u14.6",
+    4.2,
+    1.5,
+    1.12,
+    [
+     "zarm"
+    ]
+   ]
+  ],
+  "min_free_mm": 1.12,
+  "per_screw": [
+   [
+    "corner_motor rail side a M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_motor rail side b M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_motor rail end a M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_motor rail end b M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_motor holder M5x12",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_motor motor M3x6 -1-1",
+    3.3,
+    40.0
+   ],
+   [
+    "corner_motor motor M3x6 -11",
+    3.3,
+    40.0
+   ],
+   [
+    "corner_motor motor M3x6 1-1",
+    3.3,
+    40.0
+   ],
+   [
+    "corner_motor motor M3x6 11",
+    3.3,
+    40.0
+   ],
+   [
+    "corner_motor rail side a M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_motor rail side b M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_motor rail end a M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_motor rail end b M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_motor holder M5x12",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_motor motor M3x6 -1-1",
+    3.3,
+    40.0
+   ],
+   [
+    "corner_motor motor M3x6 -11",
+    3.3,
+    40.0
+   ],
+   [
+    "corner_motor motor M3x6 1-1",
+    3.3,
+    40.0
+   ],
+   [
+    "corner_motor motor M3x6 11",
+    3.3,
+    40.0
+   ],
+   [
+    "corner_idler rail side a M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_idler rail side b M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_idler rail end a M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_idler rail end b M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_idler holder M5x12",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_idler axle M3x25",
+    3.3,
+    40.0
+   ],
+   [
+    "corner_idler Y-switch M2x12 u5.1",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_idler Y-switch M2x12 u14.6",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_idler rail side a M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_idler rail side b M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_idler rail end a M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_idler rail end b M5x10",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_idler holder M5x12",
+    2.3,
+    40.0
+   ],
+   [
+    "corner_idler axle M3x25",
+    3.3,
+    40.0
+   ],
+   [
+    "ycar_L belt clamp M3x10 y-8.0",
+    3.4,
+    40.0
+   ],
+   [
+    "ycar_L belt clamp M3x10 y8.0",
+    3.4,
+    40.0
+   ],
+   [
+    "x_mount M3x8 x-138.0",
+    4.3,
+    40.0
+   ],
+   [
+    "x_mount M3x8 x-128.0",
+    4.3,
+    40.0
+   ],
+   [
+    "x_mount xmotor M3x6 -1-1",
+    4.3,
+    40.0
+   ],
+   [
+    "x_mount xmotor M3x6 -11",
+    4.3,
+    40.0
+   ],
+   [
+    "x_mount xmotor M3x6 1-1",
+    4.3,
+    40.0
+   ],
+   [
+    "x_mount xmotor M3x6 11",
+    4.3,
+    40.0
+   ],
+   [
+    "ycar_L X-switch M2x12 u5.1",
+    4.3,
+    40.0
+   ],
+   [
+    "ycar_L X-switch M2x12 u14.6",
+    4.3,
+    40.0
+   ],
+   [
+    "ycar_R belt clamp M3x10 y-8.0",
+    3.4,
+    40.0
+   ],
+   [
+    "ycar_R belt clamp M3x10 y8.0",
+    3.4,
+    40.0
+   ],
+   [
+    "ycar_R xidler M3x20",
+    4.3,
+    40.0
+   ],
+   [
+    "xcar winch M3x6 -1-1",
+    4.2,
+    40.0
+   ],
+   [
+    "xcar winch M3x6 -11",
+    4.2,
+    40.0
+   ],
+   [
+    "xcar winch M3x6 1-1",
+    4.2,
+    40.0
+   ],
+   [
+    "xcar winch M3x6 11",
+    4.2,
+    40.0
+   ],
+   [
+    "x_clamp M3x10 (-8.0,-5.0)",
+    4.4,
+    40.0
+   ],
+   [
+    "x_clamp M3x10 (2.0,-5.0)",
+    4.4,
+    40.0
+   ],
+   [
+    "zarm M3x8 (0.0,3.0)",
+    4.2,
+    40.0
+   ],
+   [
+    "zarm M3x8 (18.0,10.0)",
+    4.2,
+    40.0
+   ],
+   [
+    "zarm Z-switch M2x10 u5.1",
+    4.2,
+    1.21
+   ],
+   [
+    "zarm Z-switch M2x10 u14.6",
+    4.2,
+    1.12
+   ],
+   [
+    "claw servo tab M2x8 z-21.6",
+    5.1,
+    40.0
+   ],
+   [
+    "claw servo tab M2x8 z-49.1",
+    5.1,
+    40.0
+   ],
+   [
+    "claw gearB axle M3x16",
+    5.3,
+    40.0
+   ],
+   [
+    "claw horn M2x6 r10.0",
+    5.2,
+    40.0
+   ],
+   [
+    "claw horn M2x6 r14.0",
+    5.2,
+    40.0
+   ],
+   [
+    "claw horn centre M2x10",
+    5.2,
+    40.0
+   ],
+   [
+    "chute rail M5x8 x-110.0",
+    6.1,
+    40.0
+   ],
+   [
+    "chute rail M5x8 x-78.0",
+    6.1,
+    40.0
+   ],
+   [
+    "skirt_door M5x8 x-160.0 z50.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_door M5x8 x-160.0 z80.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_door M5x8 x-142.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_door M5x8 x-40.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_console M5x8 x160.0 z50.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_console M5x8 x160.0 z80.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_console M5x8 x110.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_console M5x8 x40.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "console bolt M3x10 x30.0",
+    7.4,
+    40.0
+   ],
+   [
+    "console bolt M3x10 x140.0",
+    7.4,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-160.0 z50.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-160.0 z80.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-110.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-40.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-160.0 z50.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-160.0 z80.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-110.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-40.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-160.0 z50.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-160.0 z80.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-110.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-40.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-160.0 z50.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-160.0 z80.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-110.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-40.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-160.0 z50.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-160.0 z80.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-110.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-40.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-160.0 z50.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-160.0 z80.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-110.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "skirt_plain M5x8 x-40.0 z10.0",
+    6.2,
+    40.0
+   ],
+   [
+    "clip M5x10 z150.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z150.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z150.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z150.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z150.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z150.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z150.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z150.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z340.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z340.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z340.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z340.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z340.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z340.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z340.0",
+    6.3,
+    40.0
+   ],
+   [
+    "clip M5x10 z340.0",
+    6.3,
+    40.0
+   ],
+   [
+    "console base M3x6 (16.9,-276.1)",
+    7.4,
+    40.0
+   ],
+   [
+    "console base M3x6 (163.1,-276.1)",
+    7.4,
+    40.0
+   ],
+   [
+    "console base M3x6 (16.9,-185.0)",
+    7.4,
+    40.0
+   ],
+   [
+    "console base M3x6 (163.1,-185.0)",
+    7.4,
+    40.0
+   ],
+   [
+    "mega M3x6 (15.24,50.8)",
+    7.1,
+    40.0
+   ],
+   [
+    "mega M3x6 (66.04,7.62)",
+    7.1,
+    40.0
+   ],
+   [
+    "mega M3x6 (66.04,35.56)",
+    7.1,
+    40.0
+   ],
+   [
+    "mega M3x6 (96.52,2.54)",
+    7.1,
+    40.0
+   ],
+   [
+    "joystick M3x10 -1-1",
+    7.3,
+    40.0
+   ],
+   [
+    "joystick M3x10 -11",
+    7.3,
+    40.0
+   ],
+   [
+    "joystick M3x10 1-1",
+    7.3,
+    40.0
+   ],
+   [
+    "joystick M3x10 11",
+    7.3,
+    40.0
+   ],
+   [
+    "oled M2x6 -1-1",
+    7.3,
+    40.0
+   ],
+   [
+    "oled M2x6 -11",
+    7.3,
+    40.0
+   ],
+   [
+    "oled M2x6 1-1",
+    7.3,
+    40.0
+   ],
+   [
+    "oled M2x6 11",
+    7.3,
+    40.0
+   ],
+   [
+    "brk_bot_x_-1-1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_x_-1-1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_y_-1-1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_y_-1-1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_x_-1+1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_x_-1+1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_y_-1+1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_y_-1+1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_x_+1-1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_x_+1-1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_y_+1-1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_y_+1-1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_x_+1+1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_x_+1+1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_y_+1+1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_bot_y_+1+1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_x_-1-1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_x_-1-1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_y_-1-1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_y_-1-1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_x_-1+1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_x_-1+1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_y_-1+1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_y_-1+1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_x_+1-1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_x_+1-1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_y_+1-1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_y_+1-1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_x_+1+1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_x_+1+1 post M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_y_+1+1 rail M5x8 button",
+    2.2,
+    40.0
+   ],
+   [
+    "brk_top_y_+1+1 post M5x8 button",
+    2.2,
+    40.0
+   ]
+  ]
+ },
+ "fail": [
+  "tool access: ['zarm Z-switch M2x10 u5.1', 4.2, 1.5, 1.21, ['zarm']]",
+  "tool access: ['zarm Z-switch M2x10 u14.6', 4.2, 1.5, 1.12, ['zarm']]"
+ ],
+ "result": "FAIL",
+ "seconds": 31
+}

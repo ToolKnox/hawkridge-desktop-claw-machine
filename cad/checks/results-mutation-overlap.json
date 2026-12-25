@@ -1,0 +1,50 @@
+{
+ "started": "2026-12-25 22:21:08",
+ "mutation": "overlap",
+ "parts": {
+  "instances": 409,
+  "printed": 43,
+  "printed_files": 20,
+  "fasteners": 291,
+  "screws": 161
+ },
+ "interference_default": {
+  "undeclared": [
+   [
+    "acrylic_L",
+    "ycar_L",
+    48.0
+   ],
+   [
+    "acrylic_R",
+    "ycar_R",
+    48.0
+   ],
+   [
+    "rod_Y+1",
+    "ycar_R",
+    13.223
+   ],
+   [
+    "rod_Y-1",
+    "ycar_L",
+    13.223
+   ]
+  ],
+  "declared_pairs": 188
+ },
+ "screws": {
+  "screws": 161,
+  "hole_checks": 220,
+  "worst_axis_mm": 0.0,
+  "bad": []
+ },
+ "fail": [
+  "interference default: ['acrylic_L', 'ycar_L', 48.0]",
+  "interference default: ['acrylic_R', 'ycar_R', 48.0]",
+  "interference default: ['rod_Y+1', 'ycar_R', 13.223]",
+  "interference default: ['rod_Y-1', 'ycar_L', 13.223]"
+ ],
+ "result": "FAIL",
+ "seconds": 29
+}

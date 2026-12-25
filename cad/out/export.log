@@ -1,0 +1,244 @@
+/media/tool/ssd-data/projects/hawkridge/maker-projects/.tools/cq-venv/lib/python3.11/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+exported corner-motor
+exported corner-idler
+exported y-carriage-left
+exported y-carriage-right
+exported y-belt-clamp
+exported x-motor-mount
+exported x-carriage
+exported x-belt-clamp
+exported z-stop-arm
+exported winch-spool
+exported claw-body
+exported claw-finger-a
+exported claw-finger-b
+exported prize-chute
+exported skirt-plain
+exported skirt-door
+exported skirt-console
+exported acrylic-clip
+exported console-shell
+exported console-base
+{
+"corner-motor": [
+2,
+[
+-33.0,
+-42.0,
+-0.0,
+33.0,
+42.0,
+62.0
+]
+],
+"corner-idler": [
+2,
+[
+-33.0,
+-42.0,
+-0.0,
+33.0,
+42.0,
+62.0
+]
+],
+"y-carriage-left": [
+1,
+[
+-29.0,
+-30.0,
+0.0,
+29.0,
+30.0,
+39.0
+]
+],
+"y-carriage-right": [
+1,
+[
+-39.5,
+-30.0,
+0.0,
+39.5,
+30.0,
+43.0
+]
+],
+"y-belt-clamp": [
+2,
+[
+-8.0,
+-12.0,
+0.0,
+8.0,
+12.0,
+33.0
+]
+],
+"x-motor-mount": [
+1,
+[
+-23.5,
+-24.5,
+0.0,
+23.5,
+24.5,
+19.225
+]
+],
+"x-carriage": [
+1,
+[
+-33.65,
+-32.0,
+-0.0,
+33.65,
+32.0,
+44.0
+]
+],
+"x-belt-clamp": [
+1,
+[
+-10.0,
+-7.5,
+-0.0,
+10.0,
+7.5,
+18.89
+]
+],
+"z-stop-arm": [
+1,
+[
+-15.7,
+-10.45,
+-0.0,
+15.7,
+10.45,
+60.0
+]
+],
+"winch-spool": [
+1,
+[
+-16.0,
+-16.0,
+-0.0,
+16.0,
+16.0,
+16.5
+]
+],
+"claw-body": [
+1,
+[
+-22.5,
+-28.0,
+0.0,
+22.5,
+28.0,
+41.0
+]
+],
+"claw-finger-a": [
+1,
+[
+-15.2465,
+-42.9222,
+-0.0,
+15.2465,
+42.9222,
+10.0
+]
+],
+"claw-finger-b": [
+1,
+[
+-15.1722,
+-42.9965,
+-0.0,
+15.1722,
+42.9965,
+10.0
+]
+],
+"prize-chute": [
+1,
+[
+-48.0,
+-69.0,
+0.0,
+48.0,
+69.0,
+112.0
+]
+],
+"skirt-plain": [
+6,
+[
+-85.0,
+-47.5,
+-0.0,
+85.0,
+47.5,
+3.0
+]
+],
+"skirt-door": [
+1,
+[
+-85.0,
+-47.5,
+-0.0,
+85.0,
+47.5,
+3.0
+]
+],
+"skirt-console": [
+1,
+[
+-85.0,
+-47.5,
+-0.0,
+85.0,
+47.5,
+3.0
+]
+],
+"acrylic-clip": [
+16,
+[
+-10.0,
+-8.0,
+-0.0,
+10.0,
+8.0,
+6.0
+]
+],
+"console-shell": [
+1,
+[
+-80.0,
+-55.0,
+-0.0,
+80.0,
+55.0,
+95.0
+]
+],
+"console-base": [
+1,
+[
+-77.4,
+-52.4,
+0.0,
+77.4,
+52.4,
+11.0
+]
+]
+}

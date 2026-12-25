@@ -1,0 +1,6 @@
+# Wokwi simulation of the desktop claw machine firmware (Wokwi for VS Code or the Wokwi CLI).
+# Build first: arduino-cli compile --fqbn arduino:avr:mega:cpu=atmega2560 --output-dir firmware/build firmware/claw_machine
+[wokwi]
+version = 1
+firmware = '../build/claw_machine.ino.hex'
+elf = '../build/claw_machine.ino.elf'

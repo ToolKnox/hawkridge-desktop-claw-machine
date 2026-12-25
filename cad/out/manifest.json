@@ -1,0 +1,332 @@
+{
+ "corner-motor": {
+  "stl": "out/stl/corner-motor.stl",
+  "step": "out/step/corner-motor.step",
+  "orientation": "plate top face on the bed (upside down)",
+  "qty": 2,
+  "bbox": [
+   -33.0,
+   -42.0,
+   -0.0,
+   33.0,
+   42.0,
+   62.0
+  ],
+  "volume_mm3": 48242.86,
+  "area_mm2": 18975.92
+ },
+ "corner-idler": {
+  "stl": "out/stl/corner-idler.stl",
+  "step": "out/step/corner-idler.step",
+  "orientation": "plate top face on the bed (upside down)",
+  "qty": 2,
+  "bbox": [
+   -33.0,
+   -42.0,
+   -0.0,
+   33.0,
+   42.0,
+   62.0
+  ],
+  "volume_mm3": 50690.83,
+  "area_mm2": 19600.25
+ },
+ "y-carriage-left": {
+  "stl": "out/stl/y-carriage-left.stl",
+  "step": "out/step/y-carriage-left.step",
+  "orientation": "outer side face (x = -153) on the bed",
+  "qty": 1,
+  "bbox": [
+   -29.0,
+   -31.15,
+   0.0,
+   29.0,
+   31.15,
+   39.0
+  ],
+  "volume_mm3": 54703.74,
+  "area_mm2": 16064.94
+ },
+ "y-carriage-right": {
+  "stl": "out/stl/y-carriage-right.stl",
+  "step": "out/step/y-carriage-right.step",
+  "orientation": "outer side face (x = +153) on the bed",
+  "qty": 1,
+  "bbox": [
+   -39.5,
+   -30.0,
+   0.0,
+   39.5,
+   30.0,
+   43.0
+  ],
+  "volume_mm3": 60695.83,
+  "area_mm2": 20847.92
+ },
+ "y-belt-clamp": {
+  "stl": "out/stl/y-belt-clamp.stl",
+  "step": "out/step/y-belt-clamp.step",
+  "orientation": "bottom face on the bed",
+  "qty": 2,
+  "bbox": [
+   -8.0,
+   -12.0,
+   0.0,
+   8.0,
+   12.0,
+   33.0
+  ],
+  "volume_mm3": 10452.75,
+  "area_mm2": 4991.67
+ },
+ "x-motor-mount": {
+  "stl": "out/stl/x-motor-mount.stl",
+  "step": "out/step/x-motor-mount.step",
+  "orientation": "motor face of the plate on the bed",
+  "qty": 1,
+  "bbox": [
+   -23.5,
+   -24.5,
+   0.0,
+   23.5,
+   24.5,
+   19.225
+  ],
+  "volume_mm3": 9560.2,
+  "area_mm2": 6210.25
+ },
+ "x-carriage": {
+  "stl": "out/stl/x-carriage.stl",
+  "step": "out/step/x-carriage.step",
+  "orientation": "-x side face on the bed",
+  "qty": 1,
+  "bbox": [
+   -33.65,
+   -32.0,
+   -0.0,
+   33.65,
+   32.0,
+   44.0
+  ],
+  "volume_mm3": 58608.88,
+  "area_mm2": 19454.15
+ },
+ "x-belt-clamp": {
+  "stl": "out/stl/x-belt-clamp.stl",
+  "step": "out/step/x-belt-clamp.step",
+  "orientation": "top face on the bed (upside down)",
+  "qty": 1,
+  "bbox": [
+   -10.0,
+   -7.5,
+   -0.0,
+   10.0,
+   7.5,
+   18.89
+  ],
+  "volume_mm3": 4493.08,
+  "area_mm2": 2624.77
+ },
+ "z-stop-arm": {
+  "stl": "out/stl/z-stop-arm.stl",
+  "step": "out/step/z-stop-arm.step",
+  "orientation": "flange top face on the bed (upside down)",
+  "qty": 1,
+  "bbox": [
+   -15.0,
+   -8.0,
+   -0.0,
+   15.0,
+   8.0,
+   60.0
+  ],
+  "volume_mm3": 8923.28,
+  "area_mm2": 5181.68
+ },
+ "winch-spool": {
+  "stl": "out/stl/winch-spool.stl",
+  "step": "out/step/winch-spool.step",
+  "orientation": "outer flange on the bed",
+  "qty": 1,
+  "bbox": [
+   -16.0,
+   -16.0,
+   -0.0,
+   16.0,
+   16.0,
+   16.5
+  ],
+  "volume_mm3": 5534.98,
+  "area_mm2": 4036.5
+ },
+ "claw-body": {
+  "stl": "out/stl/claw-body.stl",
+  "step": "out/step/claw-body.step",
+  "orientation": "back face on the bed",
+  "qty": 1,
+  "bbox": [
+   -22.5,
+   -28.0,
+   0.0,
+   22.5,
+   28.0,
+   38.68
+  ],
+  "volume_mm3": 44293.07,
+  "area_mm2": 12649.73
+ },
+ "claw-finger-a": {
+  "stl": "out/stl/claw-finger-a.stl",
+  "step": "out/step/claw-finger-a.step",
+  "orientation": "flat, front face on the bed",
+  "qty": 1,
+  "bbox": [
+   -15.2465,
+   -42.9222,
+   -0.0,
+   15.2465,
+   42.9222,
+   10.0
+  ],
+  "volume_mm3": 12177.21,
+  "area_mm2": 5533.11
+ },
+ "claw-finger-b": {
+  "stl": "out/stl/claw-finger-b.stl",
+  "step": "out/step/claw-finger-b.step",
+  "orientation": "flat, front face on the bed",
+  "qty": 1,
+  "bbox": [
+   -15.1722,
+   -42.9965,
+   -0.0,
+   15.1722,
+   42.9965,
+   10.0
+  ],
+  "volume_mm3": 12233.89,
+  "area_mm2": 5435.35
+ },
+ "prize-chute": {
+  "stl": "out/stl/prize-chute.stl",
+  "step": "out/step/prize-chute.step",
+  "orientation": "standing (table side on the bed)",
+  "qty": 1,
+  "bbox": [
+   -48.0,
+   -69.0,
+   0.0,
+   48.0,
+   69.0,
+   112.0
+  ],
+  "volume_mm3": 175479.78,
+  "area_mm2": 137784.43
+ },
+ "skirt-plain": {
+  "stl": "out/stl/skirt-plain.stl",
+  "step": "out/step/skirt-plain.step",
+  "orientation": "flat",
+  "qty": 6,
+  "bbox": [
+   -85.0,
+   -47.5,
+   -0.0,
+   85.0,
+   47.5,
+   3.0
+  ],
+  "volume_mm3": 48164.9,
+  "area_mm2": 33907.28
+ },
+ "skirt-door": {
+  "stl": "out/stl/skirt-door.stl",
+  "step": "out/step/skirt-door.step",
+  "orientation": "flat",
+  "qty": 1,
+  "bbox": [
+   -85.0,
+   -47.5,
+   -0.0,
+   85.0,
+   47.5,
+   3.0
+  ],
+  "volume_mm3": 34664.9,
+  "area_mm2": 25714.28
+ },
+ "skirt-console": {
+  "stl": "out/stl/skirt-console.stl",
+  "step": "out/step/skirt-console.step",
+  "orientation": "flat",
+  "qty": 1,
+  "bbox": [
+   -85.0,
+   -47.5,
+   -0.0,
+   85.0,
+   47.5,
+   3.0
+  ],
+  "volume_mm3": 47167.95,
+  "area_mm2": 33495.23
+ },
+ "acrylic-clip": {
+  "stl": "out/stl/acrylic-clip.stl",
+  "step": "out/step/acrylic-clip.step",
+  "orientation": "cover plate on the bed",
+  "qty": 16,
+  "bbox": [
+   -12.5,
+   -8.0,
+   -0.0,
+   12.5,
+   8.0,
+   6.0
+  ],
+  "volume_mm3": 1753.45,
+  "area_mm2": 1285.16
+ },
+ "console-shell": {
+  "stl": "out/stl/console-shell.stl",
+  "step": "out/step/console-shell.step",
+  "orientation": "top panel on the bed (upside down)",
+  "qty": 1,
+  "bbox": [
+   -80.0,
+   -55.0,
+   -0.0,
+   80.0,
+   55.0,
+   95.0
+  ],
+  "volume_mm3": 201815.58,
+  "area_mm2": 137409.61
+ },
+ "console-base": {
+  "stl": "out/stl/console-base.stl",
+  "step": "out/step/console-base.step",
+  "orientation": "flat (table side on the bed)",
+  "qty": 1,
+  "bbox": [
+   -77.4,
+   -52.4,
+   0.0,
+   77.4,
+   52.4,
+   11.0
+  ],
+  "volume_mm3": 81235.16,
+  "area_mm2": 36175.32
+ },
+ "_assembly": {
+  "step": "out/step/desktop-claw-machine-assembly.step",
+  "parts": 409,
+  "pose": {
+   "xc": 10.0,
+   "yc": 5.0,
+   "zhat": 186.5,
+   "alpha": 30.0
+  }
+ }
+}
