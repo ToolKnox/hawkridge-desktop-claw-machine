@@ -260,6 +260,8 @@ does not sink); the next start homes again before the countdown.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-desktop-claw-machine/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=desktop-claw-machine)
 - [Bill of Material (PDF)](docs/Desktop%20Claw%20Machine%20-%20Arcade%20Crane%20with%20Joystick%20and%20Prize%20Chute%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Desktop%20Claw%20Machine%20-%20Arcade%20Crane%20with%20Joystick%20and%20Prize%20Chute%20-%20Build%20Guide.pdf)
 
